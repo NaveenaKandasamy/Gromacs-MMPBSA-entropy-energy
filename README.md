@@ -79,7 +79,7 @@ These observations indicate differences in the enthalpic and entropic contributi
 
 **Comparative Binding Free Energy and Entropy Analysis**
 
-
+![Binding Free Energy and Entropy Analysis](energy.png) 
 
 ### 10. Software
 
